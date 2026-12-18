@@ -15,3 +15,7 @@ The easiest way to install these scripts is by using [Tampermonkey](https://www.
 6. Click **Install**.
 
 That's it! The script is now installed and ready to use.
+
+> **Quick Note:** If you want to use [`BypassMatureContentPostsWithoutLogin.user.js`](https://github.com/AdrianekkotekAlt/QOL-JavaScript/blob/main/BypassMatureContentPostsWithoutLogin.user.js), open Reddit in an **InPrivate/Incognito window** or a browser tab where you're not logged in.
+>
+> The script is intended to access publicly available raw `.mp4` media without requiring a Reddit login. It does **not** bypass age verification or grant access to media that Reddit restricts.
