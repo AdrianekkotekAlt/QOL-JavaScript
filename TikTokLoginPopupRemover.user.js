@@ -4,8 +4,8 @@
 // @namespace    QOL-JavaScript
 // @version      1.0
 // @description  Removes TikTok's login popup and background overlay.
-// @downloadURL  https://raw.githubusercontent.com/Adrianekkotek/QOL-JavaScript/main/TikTokLoginPopupRemover.user.js
-// @updateURL    https://raw.githubusercontent.com/Adrianekkotek/QOL-JavaScript/main/TikTokLoginPopupRemover.user.js
+// @downloadURL  https://github.com/AdrianekkotekAlt/QOL-JavaScript/raw/refs/heads/main/TikTokLoginPopupRemover.user.js
+// @updateURL    https://github.com/AdrianekkotekAlt/QOL-JavaScript/raw/refs/heads/main/TikTokLoginPopupRemover.user.js
 // @match        https://www.tiktok.com/*
 // @run-at       document-start
 // @grant        none
